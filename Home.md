@@ -6,12 +6,14 @@ If you are reading this you are probably wondering how you can share your hard w
 3. Expose Local Server
 
 ## Requirements
-Let's go through an important questions to see if this tutorial is right for your project:
+***
+Let's go through an important question to see if this tutorial is right for your project:
 * The project only uses Javascript and/or PHP?
 
 If so things are a lot easier! You can use what people call "static pages" and host it for free on github pages. You can embed surveys and forms to collect user data, use their cameras, and create pretty graphs. See these examples: 
 * [Face Substitution w/ Camera](https://auduno.github.io/clmtrackr/examples/facesubstitution.html), [Code](https://github.com/auduno/clmtrackr)
 * [Machine Learning Graphs](http://cs.stanford.edu/people/karpathy/convnetjs/demo/classify2d.html), [Code](https://github.com/karpathy/convnetjs/tree/master/demo)
+***
 
 For everyone else, we need to look at other options. This method is the quickest for those who:
 * Don't expect too much traffic (<100 people at once)
@@ -19,4 +21,4 @@ For everyone else, we need to look at other options. This method is the quickest
 * Understand that when the computer is down, the webserver is down
 * It automatically takes your ip every few minutes so once it is setup it is automagic
 
-You can do this in Windows, Mac, or Linux. The only requirement and arguable the most difficult part is that you need to have all of your code together working on one machine. 
+You can do this in Windows, Mac, or Linux but Windows will give you a harder time. The only requirement and arguable the most difficult part is that you need to have all of your code together working on one machine. So for integrating Matlab, a good option is to use Python Flask with the Matlab Engine API for Python.
