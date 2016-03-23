@@ -8,9 +8,7 @@ If you are reading this you are probably wondering how you can share your hard w
 ## Requirements
 Let's go through an important questions to see if this tutorial is right for your project:
 * My project only uses Javascript and/or PHP
-
 If so you can use what people call "static pages" and host it for free on github pages. You can embed surveys and forms to collect user data, use their cameras, and create pretty graphs. See these examples: 
 * [Face Substitution w/ Camera](https://auduno.github.io/clmtrackr/examples/facesubstitution.html), [Code](https://github.com/auduno/clmtrackr)
-
 * [Machine Learning Graphs](http://cs.stanford.edu/people/karpathy/convnetjs/demo/classify2d.html), [Code](https://github.com/karpathy/convnetjs/tree/master/demo)
 
